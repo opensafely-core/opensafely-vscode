@@ -19,7 +19,7 @@ suite("Extension Test Suite", () => {
     assert.ok(commands.includes("ehrql.debug"));
   });
 
-  test("opens the output window", async () => {
+  test("shows results in the output window", async () => {
     const extension = vscode.extensions.getExtension(
       "bennettoxford.opensafely",
     );
