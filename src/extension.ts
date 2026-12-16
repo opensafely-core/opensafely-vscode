@@ -159,7 +159,7 @@ export function activate(context: vscode.ExtensionContext) {
 
 	context.subscriptions.push(disposable);
 	context.subscriptions.push(vscode.window.onDidChangeActiveTextEditor(updateEhrqlContext));
-
+  return { getPanel: () => debugPanel };
 }
 
 function getWebviewContent(output: string, css_uri: vscode.Uri): string {
