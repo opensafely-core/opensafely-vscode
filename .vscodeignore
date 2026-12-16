@@ -12,3 +12,4 @@ vsc-extension-quickstart.md
 src/test/**
 out/test/**
 justfile
+test/**
