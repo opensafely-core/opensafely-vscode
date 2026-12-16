@@ -8,16 +8,4 @@ export default defineConfig({
   mocha: {
     timeout: 50_000,
   },
-  launchArgs: [
-    "--disable-extension=github.copilot",
-    "--disable-extension=github.copilot-chat",
-  ],
-  settings: {
-    "chat.disableAIFeatures": true,
-    "chat.agent.enabled": false,
-    "chat.mcp.access": "none",
-    "chat.mcp.discovery.enabled": false,
-    "chat.agentHost.devContainer.enabled": false,
-    "chat.remoteAgentHostsEnabled": false,
-  },
 });
