@@ -28,7 +28,7 @@ suite("Extension Test Suite", () => {
     const api = await extension.activate();
     const uri = vscode.Uri.joinPath(
       vscode.workspace.workspaceFolders![0].uri,
-      "test.py",
+      "dataset_definition.py",
     );
 
     await vscode.window.showTextDocument(uri);
