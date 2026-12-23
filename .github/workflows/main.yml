@@ -10,7 +10,6 @@ permissions:
 
 jobs:
   test:
-
     runs-on: ubuntu-24.04
 
     steps:
@@ -21,14 +20,21 @@ jobs:
       - uses: opensafely-core/setup-action@fc0f6e03d1a6fe8c53ff686b310dd08be072b8c8 # v1.9.0
         with:
           install-just: true
-      
+
       - name: Install Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: ".node-version"
           check-latest: true
           package-manager-cache: false
-      
+      - name: Install python version
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: |
+          python -m venv test/fixtures/workspace/.venv
+          test/fixtures/workspace/.venv/bin/python -m pip install opensafely
+
       - run: npm install
 
       - name: Run tests headless

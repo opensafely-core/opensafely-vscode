@@ -23,6 +23,7 @@
   "activationEvents": [
     "onLanguage:python"
   ],
+  "type": "module",
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
@@ -81,9 +82,10 @@
     "@vscode/test-electron": "^2.4.1",
     "@vscode/vsce": "^4.1.1",
     "eslint": "^10.16.0",
+    "p-wait-for": "^7.0.0",
     "typescript": "^6.0.3"
   },
-    "overrides": {
+  "overrides": {
     "serialize-javascript": ">=7.1.3",
     "@azure/msal-node": ">=7.1.0",
     "minimatch": "^11.0.1"
